@@ -1,0 +1,8 @@
+
+*.db
+*.onnx
+backup_cau_hinh/
+.venv/
+venv/
+__pycache__/
+.env

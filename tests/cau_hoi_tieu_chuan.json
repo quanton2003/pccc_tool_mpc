@@ -1,0 +1,413 @@
+{
+ "tim": [
+  {
+   "hoi": "đầu phun sprinkler phải cách trần bao nhiêu",
+   "noi": [
+    "TCVN 7336"
+   ],
+   "co": "0,08 m đến 0,30 m"
+  },
+  {
+   "hoi": "cường độ phun tối thiểu theo nhóm nguy cơ phát sinh cháy",
+   "noi": [
+    "Bảng 1"
+   ],
+   "co": "0,08"
+  },
+  {
+   "hoi": "phải dự trữ bao nhiêu đầu phun sprinkler dự phòng",
+   "noi": [
+    "Điều 5.1.12"
+   ],
+   "co": "03 đầu phun"
+  },
+  {
+   "hoi": "thời gian nạp khí nén vào đường ống sprinkler khô",
+   "noi": [
+    "Điều 5.2.7"
+   ],
+   "co": "1 h"
+  },
+  {
+   "hoi": "được mắc nối tiếp tối đa mấy bơm chữa cháy",
+   "noi": [
+    "Điều 2.2.6.1"
+   ],
+   "co": "hơn ba bơm"
+  },
+  {
+   "hoi": "chiều rộng tối thiểu của bản thang bộ thoát nạn",
+   "noi": [
+    "Điều 3.4.1"
+   ],
+   "co": "1,2 m"
+  },
+  {
+   "hoi": "chiều cao thông thủy của đường thoát nạn",
+   "noi": [
+    "Điều 3.3.6"
+   ],
+   "co": "nhỏ hơn 2 m"
+  },
+  {
+   "hoi": "số tia phun và lưu lượng nước chữa cháy trong nhà cho nhà sản xuất, nhà kho",
+   "noi": [
+    "Bảng 12"
+   ],
+   "co": "2 × 2,5"
+  },
+  {
+   "hoi": "bãi để xe điện trong chung cư cách nhau bao nhiêu mét",
+   "noi": [
+    "Sửa đổi 1:2026"
+   ],
+   "co": "tối thiểu 2 m"
+  },
+  {
+   "hoi": "nồng độ dập tắt đám cháy heptan của khí FK-5-1-12",
+   "noi": [
+    "TCVN 7161-5"
+   ],
+   "co": "4,5"
+  },
+  {
+   "hoi": "đầu báo cháy khói cách tường tối đa bao nhiêu",
+   "noi": [
+    "TCVN 7568-14:2025"
+   ],
+   "co": "5,1 m"
+  },
+  {
+   "hoi": "độ rọi tối thiểu của chiếu sáng sự cố trên đường thoát nạn",
+   "noi": [
+    "TCVN 13456"
+   ],
+   "co": "1 lux"
+  },
+  {
+   "hoi": "khoảng cách đầu phun trong nhà kho giá đỡ cao tầng",
+   "noi": [
+    "TCVN 14496"
+   ],
+   "co": "3,5 m"
+  },
+  {
+   "hoi": "tỷ lệ bình chữa cháy dự trữ",
+   "noi": [
+    "TCVN 3890"
+   ],
+   "co": "10%"
+  },
+  {
+   "hoi": "tiêu chuẩn dùng nước sinh hoạt trong khách sạn",
+   "noi": [
+    "TCVN 4513"
+   ],
+   "co": "Khách sạn"
+  },
+  {
+   "hoi": "mạng đường ống chữa cháy ngoài nhà được phép làm đường ống cụt dài bao nhiêu",
+   "noi": [
+    "QCVN 10:2025",
+    "QCVN 06"
+   ],
+   "co": "200 m"
+  },
+  {
+   "hoi": "thời gian phục hồi nước dự trữ chữa cháy",
+   "noi": [
+    "QCVN 10:2025",
+    "QCVN 06"
+   ],
+   "co": "24 h"
+  },
+  {
+   "hoi": "cửa căn hộ ở hành lang cụt cách lối thoát nạn xa nhất bao nhiêu mét",
+   "noi": [
+    "QCVN 06"
+   ],
+   "dieu": "A.2.19",
+   "co": "15 m"
+  },
+  {
+   "hoi": "nhà cao dưới 15 m có cần bãi đỗ xe chữa cháy không",
+   "noi": [
+    "QCVN 06"
+   ],
+   "dieu": "6.2.2.1",
+   "co": "60 m"
+  },
+  {
+   "hoi": "chiều dày ống dẫn khí có yêu cầu chịu lửa",
+   "noi": [
+    "QCVN 06"
+   ],
+   "dieu": "A.2.29.7",
+   "co": "0,8 mm"
+  },
+  {
+   "hoi": "kho lạnh được định nghĩa thế nào",
+   "noi": [
+    "QCVN 10:2025"
+   ],
+   "dieu": "1.4.21",
+   "co": "- 30"
+  },
+  {
+   "hoi": "khi nào máy bơm chữa cháy ngoài nhà phải điều khiển tự động hoặc từ xa",
+   "noi": [
+    "QCVN 10:2025"
+   ],
+   "dieu": "H.3.3",
+   "co": "25 L/s"
+  },
+  {
+   "hoi": "căn hộ chung cư chỉ cần bố trí sprinkler tại cửa căn hộ khi nào",
+   "noi": [
+    "QCVN 10:2025"
+   ],
+   "dieu": "1.5.12",
+   "co": "100 m"
+  },
+  {
+   "hoi": "đường kính ống tín hiệu áp lực của bơm chữa cháy",
+   "noi": [
+    "QCVN 02:2020"
+   ],
+   "dieu": "2.3.7",
+   "co": "15 mm"
+  },
+  {
+   "hoi": "trạm bơm chữa cháy đặt độc lập phải cách nhà khác bao xa",
+   "noi": [
+    "QCVN 02:2020"
+   ],
+   "dieu": "2.1.1",
+   "co": "16 m"
+  },
+  {
+   "hoi": "van trên đường ống hút của bơm phải dùng loại nào",
+   "noi": [
+    "QCVN 02:2020"
+   ],
+   "dieu": "2.6.2.4",
+   "co": "OS&Y"
+  },
+  {
+   "hoi": "mắt lưới giỏ lọc ống hút tối đa bao nhiêu",
+   "noi": [
+    "QCVN 02:2020"
+   ],
+   "dieu": "2.6.2.6",
+   "co": "12,7 mm"
+  },
+  {
+   "hoi": "khoảng cách từ đai giữ ống đến đầu phun trên đoạn uốn cong",
+   "noi": [
+    "TCVN 7336"
+   ],
+   "dieu": "5.5.23",
+   "co": "0,15"
+  },
+  {
+   "hoi": "đầu phun ngang cách trần bao nhiêu",
+   "noi": [
+    "TCVN 7336"
+   ],
+   "dieu": "5.2.13",
+   "co": "0,07 m"
+  },
+  {
+   "hoi": "màn nước thay cho bộ phận ngăn cháy cửa rộng trên 5 m lưu lượng mỗi dải",
+   "noi": [
+    "TCVN 7336"
+   ],
+   "dieu": "5.3.2.5",
+   "co": "0,5 l/s"
+  },
+  {
+   "hoi": "số đầu phun tối đa cho một cụm van điều khiển sprinkler",
+   "noi": [
+    "TCVN 7336"
+   ],
+   "dieu": "5.2.3",
+   "co": "800"
+  },
+  {
+   "hoi": "khoảng cách tối thiểu giữa các đầu phun sprinkler theo phương ngang",
+   "noi": [
+    "TCVN 7336"
+   ],
+   "dieu": "5.2.22",
+   "co": "1,5 m"
+  },
+  {
+   "hoi": "vận tốc nước tối đa trong đường ống chữa cháy",
+   "noi": [
+    "TCVN 7336"
+   ],
+   "dieu": "B.",
+   "co": "10 m/s"
+  },
+  {
+   "hoi": "dây tín hiệu báo cháy đi song song với cáp điện lực cách bao nhiêu",
+   "noi": [
+    "TCVN 7568-14"
+   ],
+   "dieu": "5.14.8",
+   "co": "0,5 m"
+  },
+  {
+   "hoi": "khoảng cách giữa các nút ấn báo cháy",
+   "noi": [
+    "TCVN 7568-14"
+   ],
+   "dieu": "5.10.3",
+   "co": "45 m"
+  },
+  {
+   "hoi": "tủ điện thể tích bao nhiêu thì phải lắp đầu báo cháy bên trong",
+   "noi": [
+    "TCVN 7568-14"
+   ],
+   "dieu": "5.8.2.5.2",
+   "co": "1 m3"
+  },
+  {
+   "hoi": "đèn chiếu sáng sự cố phải hoạt động được bao nhiêu phút",
+   "noi": [
+    "TCVN 13456"
+   ],
+   "dieu": "4.5",
+   "co": "120 min"
+  },
+  {
+   "hoi": "biển báo thoát nạn cách nhau tối đa bao nhiêu mét",
+   "noi": [
+    "TCVN 13456"
+   ],
+   "dieu": "5.2.6",
+   "co": "25 m"
+  },
+  {
+   "hoi": "độ rọi chiếu sáng sự cố trong gian phòng",
+   "noi": [
+    "TCVN 13456"
+   ],
+   "dieu": "5.1.3",
+   "co": "0,5 lux"
+  },
+  {
+   "hoi": "chiều dài mối nối mềm trên đường ống gió",
+   "noi": [
+    "TCVN 5687"
+   ],
+   "dieu": "6.11.21",
+   "co": "250 mm"
+  },
+  {
+   "hoi": "nhiệt độ và vận tốc không khí của màn gió chống lạnh ở cửa ra vào",
+   "noi": [
+    "TCVN 5687"
+   ],
+   "dieu": "6.7.2",
+   "co": "8 m/s"
+  },
+  {
+   "hoi": "gara ô tô ngầm cao tối đa bao nhiêu tầng",
+   "noi": [
+    "QCVN 13:2018"
+   ],
+   "co": "5 tầng ngầm",
+   "dieu": "2.2.1.1"
+  }
+ ],
+ "dieu": [
+  {
+   "tai_lieu": "TCVN 7336:2021",
+   "dieu": "5.2.12",
+   "co": [
+    "0,08 m đến 0,30 m",
+    "0,40 m"
+   ],
+   "trang": 15
+  },
+  {
+   "tai_lieu": "TCVN 7336",
+   "dieu": "Bảng 1",
+   "co": [
+    "0,24 0,12 60 30 120 60 4",
+    "4.2 - 0,17 - 65 180 60 3"
+   ],
+   "trang": 10
+  },
+  {
+   "tai_lieu": "QCVN 06:2022/BXD (hợp nhất 92/2026/VBHN-TT-BXD)",
+   "dieu": "3.3.6",
+   "co": [
+    "1,2 m",
+    "0,7 m"
+   ],
+   "trang": 60
+  },
+  {
+   "tai_lieu": "QCVN 02:2020/BCA",
+   "dieu": "2.2.6.1",
+   "co": [
+    "ba bơm nước chữa cháy"
+   ],
+   "trang": 9
+  },
+  {
+   "tai_lieu": "TCVN 7568-14:2025",
+   "dieu": "5.9.1.1.4",
+   "co": [
+    "5,1 m",
+    "0,5 m"
+   ],
+   "trang": 20
+  },
+  {
+   "tai_lieu": "TCVN 14496:2025",
+   "dieu": "5.4",
+   "co": [
+    "3,5 m"
+   ],
+   "trang": 11
+  },
+  {
+   "tai_lieu": "QCVN 10:2025/BCA",
+   "dieu": "H.1.4.2",
+   "co": [
+    "200 m",
+    "mạng vòng"
+   ],
+   "trang": 52
+  },
+  {
+   "tai_lieu": "QCVN 10:2025/BCA",
+   "dieu": "H.1.4.3",
+   "co": [
+    "05 trụ"
+   ],
+   "trang": 52
+  },
+  {
+   "tai_lieu": "QCVN 10:2025/BCA",
+   "dieu": "1.4.30",
+   "co": [
+    "37,8"
+   ],
+   "trang": 13
+  },
+  {
+   "tai_lieu": "TCVN 13580:2023",
+   "dieu": "4.1.5.11",
+   "co": [
+    "15",
+    "60"
+   ],
+   "trang": 12
+  }
+ ]
+}

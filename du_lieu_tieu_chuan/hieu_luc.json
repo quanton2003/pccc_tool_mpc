@@ -1,0 +1,139 @@
+{
+  "_huong_dan": [
+    "Sổ xác minh hiệu lực do NGƯỜI phụ trách ghi. Phần mềm không tự đặt 'con_hieu_luc'.",
+    "da_xac_minh: mỗi mục gồm ma, trang_thai (con_hieu_luc | het_hieu_luc | bi_thay_the | du_thao), can_cu (văn bản, đường dẫn tra cứu), nguoi, ngay.",
+    "Ví dụ: {\"ma\":\"TCVN xxxx:20xx\",\"trang_thai\":\"con_hieu_luc\",\"can_cu\":\"Tra tại ... ngày ...\",\"nguoi\":\"Nguyễn Văn A\",\"ngay\":\"2026-12-22\"}",
+    "theo_file: sửa mã/tên/năm khi phần mềm đọc sai từ bản scan. Khóa là tên file PDF.",
+    "Lưu file xong, lần tra cứu kế tiếp (trong khoảng 1 phút) sẽ áp dụng."
+  ],
+  "da_xac_minh": [
+    {
+      "ma": "TCVN 5687:2024 (file xuất bản lần 1)",
+      "trang_thai": "bi_thay_the",
+      "can_cu": "Người dùng xác định bản chính thức là file 'TCVN 5687 2024.pdf' (xuất bản lần 3); không dùng file này",
+      "nguoi": "người dùng",
+      "ngay": "2026-12-22"
+    }
+  ],
+  "theo_file": {
+    "15. QCVN 01 2020BCT.pdf": {
+      "ma": "QCVN 01:2020/BCT",
+      "ten": "QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ YÊU CẦU THIẾT KẾ CỬA HÀNG XĂNG DẦU",
+      "nam": 2020,
+      "loai": "QCVN",
+      "so": "01"
+    },
+    "QC 01_2021_bxd.pdf": {
+      "ma": "QCVN 01:2021/BXD",
+      "ten": "QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ QUY HOẠCH XÂY DỰNG",
+      "nam": 2021,
+      "loai": "QCVN",
+      "so": "01"
+    },
+    "QC 04 2021 BXD.pdf": {
+      "ma": "QCVN 04:2021/BXD",
+      "ten": "QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ NHÀ CHUNG CƯ",
+      "nam": 2021,
+      "loai": "QCVN",
+      "so": "04"
+    },
+    "QC 07-2023 137 TRANG.pdf": {
+      "ma": "QCVN 07:2023/BXD",
+      "ten": "QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ HỆ THỐNG CÔNG TRÌNH HẠ TẦNG KỸ THUẬT",
+      "nam": 2023,
+      "loai": "QCVN",
+      "so": "07"
+    },
+    "QC06-2021-Bo-Xay-Dung.pdf": {
+      "ma": "QCVN 06:2021/BXD",
+      "ten": "QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ AN TOÀN CHÁY CHO NHÀ VÀ CÔNG TRÌNH",
+      "nam": 2021,
+      "loai": "QCVN",
+      "so": "06"
+    },
+    "TT 103 NGÀY 04.11.2025 BANH HÀNH QCVN 10.pdf": {
+      "ma": "QCVN 10:2025/BCA",
+      "ten": "QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ TRANG BỊ, BỐ TRÍ PHƯƠNG TIỆN PHÒNG CHÁY, CHỮA CHÁY, CỨU NẠN, CỨU HỘ CHO NHÀ VÀ CÔNG TRÌNH",
+      "nam": 2025,
+      "loai": "QCVN",
+      "so": "10"
+    },
+    "TC 13580-2023 TG và ĐHKK -  Yêu cầu chế tạo đường ống.pdf": {
+      "ma": "TCVN 13580:2023",
+      "ten": "THÔNG GIÓ VÀ ĐIỀU HÒA KHÔNG KHÍ – YÊU CẦU CHẾ TẠO ĐƯỜNG ỐNG",
+      "nam": 2023,
+      "loai": "TCVN",
+      "so": "13580"
+    },
+    "TC 13581_2023 Thông gió và ĐHKK -  Yêu cầu lắp đặt đường ống và nghiệm thu hệ thống.pdf": {
+      "ma": "TCVN 13581:2023",
+      "ten": "THÔNG GIÓ VÀ ĐIỀU HÒA KHÔNG KHÍ – YÊU CẦU LẮP ĐẶT ĐƯỜNG ỐNG VÀ NGHIỆM THU HỆ THỐNG",
+      "nam": 2023,
+      "loai": "TCVN",
+      "so": "13581"
+    },
+    "TC 7161-9_2009_907354.pdf": {
+      "ma": "TCVN 7161-9:2009",
+      "ten": "HỆ THỐNG CHỮA CHÁY BẰNG KHÍ – TÍNH CHẤT VẬT LÝ VÀ THIẾT KẾ HỆ THỐNG – PHẦN 9: KHÍ CHỮA CHÁY HFC-227ea",
+      "nam": 2009,
+      "loai": "TCVN",
+      "so": "7161-9"
+    },
+    "TCVN 639 72.2010.pdf": {
+      "ma": "TCVN 6396-72:2010",
+      "ten": "YÊU CẦU AN TOÀN VỀ CẤU TẠO VÀ LẮP ĐẶT THANG MÁY – PHẦN 72: THANG MÁY CHỮA CHÁY",
+      "nam": 2010,
+      "loai": "TCVN",
+      "so": "6396-72"
+    },
+    "TCVN_6396_72_2010.pdf": {
+      "ma": "TCVN 6396-72:2010",
+      "ten": "YÊU CẦU AN TOÀN VỀ CẤU TẠO VÀ LẮP ĐẶT THANG MÁY – PHẦN 72: THANG MÁY CHỮA CHÁY",
+      "nam": 2010,
+      "loai": "TCVN",
+      "so": "6396-72"
+    },
+    "TCVN14538_2025_PCCC_ He thong truyen tin bao chay.pdf": {
+      "ma": "TCVN 14538:2025",
+      "ten": "PHÒNG CHÁY CHỮA CHÁY – HỆ THỐNG TRUYỀN TIN BÁO CHÁY",
+      "nam": 2025,
+      "loai": "TCVN",
+      "so": "14538"
+    },
+    "TCVN_6379_2024.pdf": {
+      "ma": "TCVN 6379:2024",
+      "ten": "THIẾT BỊ CHỮA CHÁY – TRỤ NƯỚC CHỮA CHÁY",
+      "nam": 2024,
+      "loai": "TCVN",
+      "so": "6379"
+    },
+    "tCVN_9255_2012.pdf": {
+      "ma": "TCVN 9255:2012",
+      "ten": "TIÊU CHUẨN TÍNH NĂNG TRONG TÒA NHÀ – ĐỊNH NGHĨA, PHƯƠNG PHÁP TÍNH CÁC CHỈ SỐ DIỆN TÍCH VÀ KHÔNG GIAN",
+      "nam": 2012,
+      "loai": "TCVN",
+      "so": "9255"
+    },
+    "TC 4513.1988 Cấp nước.pdf": {
+      "ma": "TCVN 4513:1988",
+      "ten": "CẤP NƯỚC BÊN TRONG – TIÊU CHUẨN THIẾT KẾ",
+      "nam": 1988,
+      "loai": "TCVN",
+      "so": "4513"
+    },
+    "BXD_31-2026-TT-BXD_15062026.pdf": {
+      "ma": "Thông tư 31/2026/TT-BXD",
+      "ten": "BAN HÀNH SỬA ĐỔI 01:2026 QCVN 04:2021/BXD VỀ NHÀ CHUNG CƯ",
+      "nam": 2026,
+      "loai": "Thông tư",
+      "so": "31"
+    },
+    "TC 5687-ThongGio.DHKK-BanHanh.21022024.pdf": {
+      "ma": "TCVN 5687:2024 (file xuất bản lần 1)",
+      "ten": "THÔNG GIÓ ĐIỀU HÒA KHÔNG KHÍ – YÊU CẦU THIẾT KẾ",
+      "nam": 2024,
+      "loai": "TCVN",
+      "so": "5687"
+    }
+  }
+}

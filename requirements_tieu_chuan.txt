@@ -1,0 +1,5 @@
+# Kho tiêu chuẩn: đọc PDF + OCR, embedding cục bộ
+pymupdf==2.3
+onnxruntime>=1.24
+tokenizers==1.0.0
+numpy>=2
